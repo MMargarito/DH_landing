@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataHarmony - Clean Messy CSVs in One Click</title>
+    <meta name="description" content="Automatically clean CSV exports from QuickBooks, Salesforce, Xero. Fix dates, align columns, remove anomalies instantly.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+</head>
+<body>
+    <!-- Background Pattern -->
+    <div class="bg-pattern"></div>
+    
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">DataHarmony</span>
+            </div>
+            <button class="nav-cta" data-open-modal>Join Waitlist</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-container">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                For Accountants & Finance Teams
+            </div>
+            
+            <h1 class="hero-title">
+                Stop spending 2 hours fixing CSV dates every month-end.
+            </h1>
+            
+            <p class="hero-subtitle">
+                Automatically clean CSV exports from QuickBooks, Salesforce, and Xero. 
+                Fix date formats, align columns, and remove anomalies—all in one click.
+            </p>
+            
+            <div class="hero-cta">
+                <button class="btn-primary" data-open-modal>
+                    <span>Join Waitlist</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </button>
+                <p class="cta-note">Free early access • No credit card required</p>
+            </div>
+
+            <!-- Hero Visual -->
+            <div class="hero-visual">
+                <div class="visual-window">
+                    <div class="window-header">
+                        <div class="window-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <span class="window-title">monthly_report.csv</span>
+                    </div>
+                    <div class="window-content">
+                        <div class="csv-before">
+                            <div class="csv-label">Before</div>
+                            <code>
+                                <span class="csv-error">12/31/2024</span>
+                                <span class="csv-error">2024-31-12</span>
+                                <span class="csv-error">Dec 31, 24</span>
+                                <span class="csv-error">31.12.2024</span>
+                            </code>
+                        </div>
+                        <div class="csv-arrow">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </div>
+                        <div class="csv-after">
+                            <div class="csv-label">After</div>
+                            <code>
+                                <span class="csv-success">2024-12-31</span>
+                                <span class="csv-success">2024-12-31</span>
+                                <span class="csv-success">2024-12-31</span>
+                                <span class="csv-success">2024-12-31</span>
+                            </code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Trusted Sources -->
+    <section class="sources">
+        <div class="sources-container">
+            <p class="sources-label">Works with your favorite tools</p>
+            <div class="sources-logos">
+                <span class="source-logo">QuickBooks</span>
+                <span class="source-logo">Salesforce</span>
+                <span class="source-logo">Xero</span>
+                <span class="source-logo">SAP</span>
+                <span class="source-logo">NetSuite</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="features-container">
+            <div class="section-header">
+                <h2 class="section-title">Everything you need to clean CSVs</h2>
+                <p class="section-subtitle">One tool. No more manual formatting. No more month-end headaches.</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card" style="--delay: 0">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2v-4M9 21H5a2 2 0 0 1-2-2v-4m0-6v6"/>
+                        </svg>
+                    </div>
+                    <h3>Detect CSV Source</h3>
+                    <p>Automatically identifies whether your file came from QuickBooks, Salesforce, Xero, or 20+ other platforms.</p>
+                </div>
+                
+                <div class="feature-card" style="--delay: 1">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 3v18M3 12h18M7.5 7.5l9 9M16.5 7.5l-9 9"/>
+                        </svg>
+                    </div>
+                    <h3>Auto-Standardize Formats</h3>
+                    <p>Converts all data to consistent formats based on your preferences. USD, EUR, dates—all unified.</p>
+                </div>
+                
+                <div class="feature-card" style="--delay: 2">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="3" y="4" width="18" height="18" rx="2"/>
+                            <path d="M16 2v4M8 2v4M3 10h18"/>
+                        </svg>
+                    </div>
+                    <h3>Fix Date Formatting</h3>
+                    <p>MM/DD/YYYY, DD-MM-YY, ISO 8601—no matter the input, get perfect output every time.</p>
+                </div>
+                
+                <div class="feature-card" style="--delay: 3">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M19 6L5 6M19 6l-2-2m2 2l-2 2M5 18h14M5 18l2-2m-2 2l2 2"/>
+                        </svg>
+                    </div>
+                    <h3>Remove Anomalies</h3>
+                    <p>Strips hidden characters, extra whitespace, encoding issues, and other invisible data gremlins.</p>
+                </div>
+                
+                <div class="feature-card" style="--delay: 4">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/>
+                        </svg>
+                    </div>
+                    <h3>Export Anywhere</h3>
+                    <p>Send clean data back to Excel, Google Sheets, or download as a perfectly formatted CSV.</p>
+                </div>
+                
+                <div class="feature-card feature-highlight" style="--delay: 5">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                        </svg>
+                    </div>
+                    <h3>One-Click Clean</h3>
+                    <p>Drop your file, click clean, done. What used to take 2 hours now takes 2 seconds.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="proof">
+        <div class="proof-container">
+            <div class="proof-stats">
+                <div class="stat">
+                    <span class="stat-value">2+</span>
+                    <span class="stat-label">Hours saved per month-end</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value">20+</span>
+                    <span class="stat-label">CSV formats supported</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value">1</span>
+                    <span class="stat-label">Click to clean everything</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <div class="cta-content">
+                <h2>Ready to reclaim your month-end?</h2>
+                <p>Join the waitlist and be first to get access when we launch.</p>
+                
+                <form class="cta-form" id="inline-signup-form" action="https://formsubmit.co/manuel.margarito94@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="New DataHarmony Waitlist Signup!">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="">
+                    
+                    <div class="form-row">
+                        <input 
+                            type="email" 
+                            name="email" 
+                            placeholder="Enter your work email" 
+                            required
+                            class="form-input"
+                        >
+                        <button type="submit" class="btn-primary">
+                            <span>Join Waitlist</span>
+                        </button>
+                    </div>
+                    <p class="form-note">🔒 No spam. Unsubscribe anytime.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-icon">◈</span>
+                    <span class="logo-text">DataHarmony</span>
+                </div>
+                <p>Clean CSVs. Faster closes. Happy accountants.</p>
+            </div>
+            <div class="footer-links">
+                <a href="mailto:hello@dataharmony.io">Contact</a>
+                <a href="#features">Features</a>
+            </div>
+            <p class="footer-copy">© 2024 DataHarmony. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal-overlay" id="modal">
+        <div class="modal">
+            <button class="modal-close" data-close-modal>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 6L6 18M6 6l12 12"/>
+                </svg>
+            </button>
+            
+            <div class="modal-content">
+                <div class="modal-icon">📊</div>
+                <h2>Join the Waitlist</h2>
+                <p>Be the first to know when DataHarmony launches. Get early access and exclusive pricing.</p>
+                
+                <form class="modal-form" id="modal-signup-form" action="https://formsubmit.co/manuel.margarito94@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="New DataHarmony Waitlist Signup!">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="">
+                    
+                    <div class="form-group">
+                        <label for="modal-email">Work Email</label>
+                        <input 
+                            type="email" 
+                            id="modal-email" 
+                            name="email" 
+                            placeholder="you@company.com" 
+                            required
+                            class="form-input"
+                        >
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="modal-role">Your Role (optional)</label>
+                        <select id="modal-role" name="role" class="form-input">
+                            <option value="">Select your role...</option>
+                            <option value="Junior Accountant">Junior Accountant</option>
+                            <option value="Senior Accountant">Senior Accountant</option>
+                            <option value="Controller">Controller</option>
+                            <option value="CFO">CFO</option>
+                            <option value="Finance Manager">Finance Manager</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary btn-full">
+                        <span>Join Waitlist</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                    
+                    <p class="form-note">🔒 No spam, ever. Unsubscribe anytime.</p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Toast -->
+    <div class="toast" id="toast">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+            <polyline points="22 4 12 14.01 9 11.01"/>
+        </svg>
+        <span>You're on the list! We'll be in touch soon.</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
